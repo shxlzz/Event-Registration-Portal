@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Event Registration Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎫 Event Registration Portal</h1>
+    <p class="subtitle">Register for your favorite events!</p>
+
+    <form id="registrationForm">
+      <label>Full Name *</label>
+      <input type="text" id="fullName" placeholder="Enter your name" required />
+
+      <label>Email *</label>
+      <input type="email" id="email" placeholder="example@mail.com" required />
+
+      <label>Phone Number *</label>
+      <input type="text" id="phone" placeholder="10 digit number" required />
+
+      <label>Select Event *</label>
+      <select id="eventName" required>
+        <option value="">-- Choose an Event --</option>
+        <option value="Tech Conference 2025">Tech Conference 2025</option>
+        <option value="AI Workshop">AI Workshop</option>
+        <option value="Startup Summit">Startup Summit</option>
+        <option value="Hackathon 2025">Hackathon 2025</option>
+      </select>
+
+      <label>Organization (optional)</label>
+      <input type="text" id="organization" placeholder="College/Company" />
+
+      <button type="submit">Register Now</button>
+    </form>
+
+    <div id="responseMessage"></div>
+
+    <p class="admin-link"><a href="admin.html">View Admin Panel →</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
